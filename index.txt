@@ -1,0 +1,18 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio - Clases e Identificadores</title>
+    <!-- Vinculación con hoja de estilos externa -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Título con identificador -->
+    <h1 id="tituloPrincipal">Este es el título principal</h1>
+
+    <!-- Ejemplos con clase -->
+    <p class="destacado">Este párrafo está resaltado con la clase .destacado.</p>
+    <span class="destacado">Este texto en span también tiene la clase destacado.</span>
+    <p>Este párrafo no tiene estilos aplicados.</p>
+</body>
+</html>
